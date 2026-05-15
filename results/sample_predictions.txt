@@ -1,0 +1,42 @@
+Sample Predictions (LSTM Model)
+============================================================
+Text   : like new payment easy use ticket number
+True   : 2
+Predict: 1
+------------------------------------------------------------
+Text   : great service clear communication support team
+True   : 2
+Predict: 1
+------------------------------------------------------------
+Text   : refund still pending experience frustrating
+True   : 0
+Predict: 1
+------------------------------------------------------------
+Text   : app crashes whenever try use analytics
+True   : 0
+Predict: 1
+------------------------------------------------------------
+Text   : response team helpful professional
+True   : 2
+Predict: 1
+------------------------------------------------------------
+Text   : someone explain difference plans
+True   : 1
+Predict: 1
+------------------------------------------------------------
+Text   : like new video call easy use
+True   : 2
+Predict: 1
+------------------------------------------------------------
+Text   : like new report download easy use
+True   : 2
+Predict: 1
+------------------------------------------------------------
+Text   : someone explain difference plans
+True   : 1
+Predict: 1
+------------------------------------------------------------
+Text   : want understand warranty terms product
+True   : 1
+Predict: 1
+------------------------------------------------------------
